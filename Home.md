@@ -27,3 +27,7 @@ https://www.arduino.cc/en/Tutorial/MidiDevice
 https://www.arduino.cc/en/Reference/MIDIUSB
 
 
+![Simple Wirig](https://github.com/Skidude88/DIY-Guitar-Stomp-Pedal-Arduino-Pro-Micro-with-Amplitube-4/blob/main/img/Wiring.jpg)
+
+![Finished Project](https://github.com/Skidude88/DIY-Guitar-Stomp-Pedal-Arduino-Pro-Micro-with-Amplitube-4/blob/main/img/Final%20s%20labeled.jpg)
+
