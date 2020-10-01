@@ -26,6 +26,8 @@ https://www.arduino.cc/en/Tutorial/MidiDevice
 
 https://www.arduino.cc/en/Reference/MIDIUSB
 
+https://github.com/tttapa/tttapa.github.io/tree/master/PDF
+
 ## Code Notes
 
 .ino Code uses two midi commands - "Program Change" and "Control Change"
